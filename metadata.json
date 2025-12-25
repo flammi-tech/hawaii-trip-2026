@@ -1,0 +1,7 @@
+{
+  "name": "Hawaii 2027 Family Trip Planner & Journal",
+  "description": "A comprehensive app to plan your Hawaii trip and record precious moments using AI-powered journaling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
